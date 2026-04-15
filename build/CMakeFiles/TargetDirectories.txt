@@ -1,0 +1,3 @@
+/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles/game.dir
+/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles/edit_cache.dir
+/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles/rebuild_cache.dir
