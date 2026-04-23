@@ -3,16 +3,16 @@
 
 namespace Entities {
 
-    static const float LILA_TARGET_HEIGHT = 260.f;
+    static const float LILA_TARGET_HEIGHT = 180.f;
 
     Player::Player()
         : currentState(PlayerState::Run),
           previousState(PlayerState::Run),
           velocity(0.f, 0.f),
-          jumpForce(1400.f),
-          gravity(3200.f),
+          jumpForce(1200.f),
+          gravity(2800.f),
           isGrounded(true),
-          groundY(800.f),
+          groundY(700.f),
           currentFrame(0),
           animationTimer(0.f),
           frameDuration(0.08f),
@@ -31,6 +31,11 @@ namespace Entities {
     void Player::init() {
         loadTextures();
 
+        std::cout << "=== PLAYER DEBUG ===\n";
+        std::cout << "Run size: " << textureRun.getSize().x << "x"
+                  << textureRun.getSize().y << "\n";
+        std::cout << "====================\n";
+
         sprite.setTexture(textureRun);
         currentTotalFrames = RUN_FRAMES;
         currentFrameW = textureRun.getSize().x / RUN_FRAMES;
@@ -42,13 +47,12 @@ namespace Entities {
         sprite.setScale(scale, scale);
 
         sprite.setOrigin(currentFrameW / 2.f, (float)currentFrameH);
-        sprite.setPosition(220.f, groundY);
+        sprite.setPosition(200.f, groundY);
 
-        // Shadow
-        shadow.setRadius(50.f);
+        shadow.setRadius(40.f);
         shadow.setScale(1.2f, 0.35f);
         shadow.setFillColor(sf::Color(0, 0, 0, 100));
-        shadow.setOrigin(50.f, 50.f);
+        shadow.setOrigin(40.f, 40.f);
     }
 
     void Player::loadTextures() {
@@ -170,7 +174,6 @@ namespace Entities {
         applyPhysics(deltaTime);
         updateAnimation(deltaTime);
 
-        // Update shadow position (stays at ground under player)
         shadow.setPosition(sprite.getPosition().x, groundY - 5.f);
     }
 
@@ -182,7 +185,6 @@ namespace Entities {
     sf::FloatRect Player::getBounds() const {
         sf::FloatRect b = sprite.getGlobalBounds();
 
-        // Tighter hitbox for fairer collisions
         float shrinkX = b.width  * 0.30f;
         float shrinkY = b.height * 0.08f;
 

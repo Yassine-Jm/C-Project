@@ -632,6 +632,23 @@ CMakeFiles/game.dir/src/Entities/Player.cpp.o: /home/yassinejamili/Documents/Lil
 CMakeFiles/game.dir/src/main.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/main.cpp \
   /home/yassinejamili/Documents/LilasEscape/include/Entities/Obstacle.hpp \
   /home/yassinejamili/Documents/LilasEscape/include/Entities/Player.hpp \
+  /usr/include/SFML/Audio.hpp \
+  /usr/include/SFML/Audio/AlResource.hpp \
+  /usr/include/SFML/Audio/Export.hpp \
+  /usr/include/SFML/Audio/InputSoundFile.hpp \
+  /usr/include/SFML/Audio/Listener.hpp \
+  /usr/include/SFML/Audio/Music.hpp \
+  /usr/include/SFML/Audio/OutputSoundFile.hpp \
+  /usr/include/SFML/Audio/Sound.hpp \
+  /usr/include/SFML/Audio/SoundBuffer.hpp \
+  /usr/include/SFML/Audio/SoundBufferRecorder.hpp \
+  /usr/include/SFML/Audio/SoundFileFactory.hpp \
+  /usr/include/SFML/Audio/SoundFileFactory.inl \
+  /usr/include/SFML/Audio/SoundFileReader.hpp \
+  /usr/include/SFML/Audio/SoundFileWriter.hpp \
+  /usr/include/SFML/Audio/SoundRecorder.hpp \
+  /usr/include/SFML/Audio/SoundSource.hpp \
+  /usr/include/SFML/Audio/SoundStream.hpp \
   /usr/include/SFML/Config.hpp \
   /usr/include/SFML/Graphics.hpp \
   /usr/include/SFML/Graphics/BlendMode.hpp \
@@ -855,7 +872,9 @@ CMakeFiles/game.dir/src/main.cpp.o: /home/yassinejamili/Documents/LilasEscape/sr
   /usr/include/c++/15/bits/stl_iterator_base_types.h \
   /usr/include/c++/15/bits/stl_map.h \
   /usr/include/c++/15/bits/stl_multimap.h \
+  /usr/include/c++/15/bits/stl_multiset.h \
   /usr/include/c++/15/bits/stl_pair.h \
+  /usr/include/c++/15/bits/stl_set.h \
   /usr/include/c++/15/bits/stl_tempbuf.h \
   /usr/include/c++/15/bits/stl_tree.h \
   /usr/include/c++/15/bits/stl_uninitialized.h \
@@ -906,6 +925,7 @@ CMakeFiles/game.dir/src/main.cpp.o: /home/yassinejamili/Documents/LilasEscape/sr
   /usr/include/c++/15/pstl/execution_defs.h \
   /usr/include/c++/15/pstl/glue_algorithm_defs.h \
   /usr/include/c++/15/pstl/pstl_config.h \
+  /usr/include/c++/15/set \
   /usr/include/c++/15/stdexcept \
   /usr/include/c++/15/streambuf \
   /usr/include/c++/15/string \
@@ -1040,8 +1060,6 @@ CMakeFiles/game.dir/src/Entities/Player.cpp.o:
 
 /usr/lib64/libopenal.so.1:
 
-/usr/lib64/libogg.so.0:
-
 /usr/lib64/libharfbuzz.so.0:
 
 /usr/lib64/libgraphite2.so.3:
@@ -1055,8 +1073,6 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 /usr/lib64/libcap.so.2:
 
 /usr/lib64/libbz2.so.1:
-
-/usr/lib64/libXrandr.so.2:
 
 /usr/lib64/libXext.so.6:
 
@@ -1098,13 +1114,13 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 
 /usr/include/c++/15/tr1/beta_function.tcc:
 
-/usr/include/c++/15/tr1/bessel_function.tcc:
-
 /usr/include/c++/15/limits:
 
 /usr/include/c++/15/cmath:
 
-/usr/include/bits/mathcalls.h:
+/usr/include/c++/15/bits/stl_set.h:
+
+/usr/include/c++/15/bits/stl_multiset.h:
 
 /usr/include/c++/15/tr1/hypergeometric.tcc:
 
@@ -1119,6 +1135,38 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 /usr/include/bits/fp-logb.h:
 
 /usr/include/bits/flt-eval-method.h:
+
+/usr/include/SFML/Audio/SoundSource.hpp:
+
+/usr/include/bits/mathcalls.h:
+
+/usr/include/SFML/Audio/SoundRecorder.hpp:
+
+/usr/include/SFML/Audio/SoundFileReader.hpp:
+
+/usr/include/SFML/Audio/SoundFileFactory.inl:
+
+/usr/include/c++/15/tr1/bessel_function.tcc:
+
+/usr/include/SFML/Audio/SoundFileFactory.hpp:
+
+/usr/include/SFML/Audio/SoundBufferRecorder.hpp:
+
+/usr/lib64/libXrandr.so.2:
+
+/usr/include/SFML/Audio/Sound.hpp:
+
+/usr/include/SFML/Audio/OutputSoundFile.hpp:
+
+/usr/include/SFML/Audio/Listener.hpp:
+
+/usr/include/SFML/Audio/InputSoundFile.hpp:
+
+/usr/lib64/libogg.so.0:
+
+/usr/include/SFML/Audio/Export.hpp:
+
+/usr/include/SFML/Audio/AlResource.hpp:
 
 /home/yassinejamili/Documents/LilasEscape/include/Entities/Player.hpp:
 
@@ -1281,6 +1329,8 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 /usr/include/SFML/Window/WindowStyle.hpp:
 
 /usr/include/SFML/Window/WindowHandle.hpp:
+
+/usr/include/SFML/Audio.hpp:
 
 /usr/include/SFML/System/ThreadLocalPtr.inl:
 
@@ -1478,6 +1528,8 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 
 /usr/include/SFML/Window/Cursor.hpp:
 
+/usr/include/SFML/Audio/SoundStream.hpp:
+
 /usr/include/c++/15/cctype:
 
 /usr/include/bits/types/struct_FILE.h:
@@ -1519,6 +1571,8 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 /usr/include/SFML/System/NonCopyable.hpp:
 
 /usr/lib64/libX11.so.6:
+
+/usr/include/SFML/Audio/SoundFileWriter.hpp:
 
 /usr/include/bits/stdint-least.h:
 
@@ -1585,6 +1639,8 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 /usr/lib/gcc/x86_64-redhat-linux/15/include/stddef.h:
 
 /usr/include/c++/15/bits/localefwd.h:
+
+/usr/include/SFML/Audio/Music.hpp:
 
 /usr/include/bits/types/struct_timeval.h:
 
@@ -1660,6 +1716,8 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 
 /usr/include/c++/15/bits/predefined_ops.h:
 
+/usr/include/SFML/Audio/SoundBuffer.hpp:
+
 /usr/include/bits/floatn-common.h:
 
 /usr/include/c++/15/bits/exception_ptr.h:
@@ -1699,6 +1757,8 @@ CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 /usr/include/c++/15/bits/locale_facets_nonio.h:
 
 /usr/include/c++/15/exception:
+
+/usr/include/c++/15/set:
 
 /usr/include/SFML/Window.hpp:
 

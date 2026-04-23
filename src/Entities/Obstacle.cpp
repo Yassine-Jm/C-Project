@@ -8,19 +8,18 @@ namespace Entities {
     {
         if (texture.getSize().x == 0 || texture.getSize().y == 0) {
             useFallback = true;
-            fallback.setSize(sf::Vector2f(110.f, 140.f));
+            fallback.setSize(sf::Vector2f(90.f, 110.f));
             fallback.setFillColor(sf::Color(220, 60, 60));
             fallback.setOutlineColor(sf::Color::Black);
             fallback.setOutlineThickness(3.f);
-            fallback.setOrigin(55.f, 140.f);
+            fallback.setOrigin(45.f, 110.f);
             fallback.setPosition(startX, streetLevel);
             return;
         }
 
         sprite.setTexture(texture);
 
-        // Obstacle height ~150px (smaller than player, so jumpable)
-        const float TARGET_HEIGHT = 150.f;
+        const float TARGET_HEIGHT = 120.f;
         float scale = TARGET_HEIGHT / texture.getSize().y;
         sprite.setScale(scale, scale);
 
@@ -44,7 +43,6 @@ namespace Entities {
     sf::FloatRect Obstacle::getBounds() const {
         sf::FloatRect b = useFallback ? fallback.getGlobalBounds()
                                       : sprite.getGlobalBounds();
-        // Tight hitbox — only the core of obstacle triggers game over
         float shrinkX = b.width  * 0.20f;
         float shrinkY = b.height * 0.05f;
         b.left   += shrinkX;
