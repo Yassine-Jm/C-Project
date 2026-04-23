@@ -2,22 +2,9 @@ game: \
   /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crt1.o \
   /usr/lib/gcc/x86_64-redhat-linux/15/../../../../lib64/crti.o \
   /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o \
-  CMakeFiles/game.dir/src/Core/Game.cpp.o \
-  CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o \
-  CMakeFiles/game.dir/src/Core/Window.cpp.o \
-  CMakeFiles/game.dir/src/Entities/Dog.cpp.o \
-  CMakeFiles/game.dir/src/Entities/Enemy.cpp.o \
-  CMakeFiles/game.dir/src/Entities/Player.cpp.o \
-  CMakeFiles/game.dir/src/Levels/Level.cpp.o \
-  CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o \
-  CMakeFiles/game.dir/src/States/GameState.cpp.o \
-  CMakeFiles/game.dir/src/States/MenuState.cpp.o \
-  CMakeFiles/game.dir/src/States/PauseState.cpp.o \
-  CMakeFiles/game.dir/src/States/State.cpp.o \
-  CMakeFiles/game.dir/src/Utils/Collision.cpp.o \
-  CMakeFiles/game.dir/src/Utils/Math.cpp.o \
-  CMakeFiles/game.dir/src/Utils/Raycast.cpp.o \
   CMakeFiles/game.dir/src/main.cpp.o \
+  CMakeFiles/game.dir/src/Entities/Player.cpp.o \
+  CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o \
   /usr/lib64/libsfml-graphics.so.2.6.2 \
   /usr/lib64/libsfml-window.so.2.6.2 \
   /usr/lib64/libsfml-audio.so.2.6.2 \
@@ -83,37 +70,11 @@ game: \
 
 /usr/lib/gcc/x86_64-redhat-linux/15/crtbegin.o:
 
-CMakeFiles/game.dir/src/Core/Game.cpp.o:
-
-CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o:
-
-CMakeFiles/game.dir/src/Core/Window.cpp.o:
-
-CMakeFiles/game.dir/src/Entities/Dog.cpp.o:
-
-CMakeFiles/game.dir/src/Entities/Enemy.cpp.o:
+CMakeFiles/game.dir/src/main.cpp.o:
 
 CMakeFiles/game.dir/src/Entities/Player.cpp.o:
 
-CMakeFiles/game.dir/src/Levels/Level.cpp.o:
-
-CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o:
-
-CMakeFiles/game.dir/src/States/GameState.cpp.o:
-
-CMakeFiles/game.dir/src/States/MenuState.cpp.o:
-
-CMakeFiles/game.dir/src/States/PauseState.cpp.o:
-
-CMakeFiles/game.dir/src/States/State.cpp.o:
-
-CMakeFiles/game.dir/src/Utils/Collision.cpp.o:
-
-CMakeFiles/game.dir/src/Utils/Math.cpp.o:
-
-CMakeFiles/game.dir/src/Utils/Raycast.cpp.o:
-
-CMakeFiles/game.dir/src/main.cpp.o:
+CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o:
 
 /usr/lib64/libsfml-graphics.so.2.6.2:
 

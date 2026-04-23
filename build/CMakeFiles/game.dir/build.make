@@ -72,220 +72,10 @@ include CMakeFiles/game.dir/flags.make
 CMakeFiles/game.dir/codegen:
 .PHONY : CMakeFiles/game.dir/codegen
 
-CMakeFiles/game.dir/src/Core/Game.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Core/Game.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Core/Game.cpp
-CMakeFiles/game.dir/src/Core/Game.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/game.dir/src/Core/Game.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Core/Game.cpp.o -MF CMakeFiles/game.dir/src/Core/Game.cpp.o.d -o CMakeFiles/game.dir/src/Core/Game.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Core/Game.cpp
-
-CMakeFiles/game.dir/src/Core/Game.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Core/Game.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Core/Game.cpp > CMakeFiles/game.dir/src/Core/Game.cpp.i
-
-CMakeFiles/game.dir/src/Core/Game.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Core/Game.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Core/Game.cpp -o CMakeFiles/game.dir/src/Core/Game.cpp.s
-
-CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Core/ResourceManager.cpp
-CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o -MF CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o.d -o CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Core/ResourceManager.cpp
-
-CMakeFiles/game.dir/src/Core/ResourceManager.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Core/ResourceManager.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Core/ResourceManager.cpp > CMakeFiles/game.dir/src/Core/ResourceManager.cpp.i
-
-CMakeFiles/game.dir/src/Core/ResourceManager.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Core/ResourceManager.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Core/ResourceManager.cpp -o CMakeFiles/game.dir/src/Core/ResourceManager.cpp.s
-
-CMakeFiles/game.dir/src/Core/Window.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Core/Window.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Core/Window.cpp
-CMakeFiles/game.dir/src/Core/Window.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/game.dir/src/Core/Window.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Core/Window.cpp.o -MF CMakeFiles/game.dir/src/Core/Window.cpp.o.d -o CMakeFiles/game.dir/src/Core/Window.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Core/Window.cpp
-
-CMakeFiles/game.dir/src/Core/Window.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Core/Window.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Core/Window.cpp > CMakeFiles/game.dir/src/Core/Window.cpp.i
-
-CMakeFiles/game.dir/src/Core/Window.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Core/Window.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Core/Window.cpp -o CMakeFiles/game.dir/src/Core/Window.cpp.s
-
-CMakeFiles/game.dir/src/Entities/Dog.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Entities/Dog.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Entities/Dog.cpp
-CMakeFiles/game.dir/src/Entities/Dog.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/game.dir/src/Entities/Dog.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Entities/Dog.cpp.o -MF CMakeFiles/game.dir/src/Entities/Dog.cpp.o.d -o CMakeFiles/game.dir/src/Entities/Dog.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Entities/Dog.cpp
-
-CMakeFiles/game.dir/src/Entities/Dog.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Entities/Dog.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Entities/Dog.cpp > CMakeFiles/game.dir/src/Entities/Dog.cpp.i
-
-CMakeFiles/game.dir/src/Entities/Dog.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Entities/Dog.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Entities/Dog.cpp -o CMakeFiles/game.dir/src/Entities/Dog.cpp.s
-
-CMakeFiles/game.dir/src/Entities/Enemy.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Entities/Enemy.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Entities/Enemy.cpp
-CMakeFiles/game.dir/src/Entities/Enemy.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/game.dir/src/Entities/Enemy.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Entities/Enemy.cpp.o -MF CMakeFiles/game.dir/src/Entities/Enemy.cpp.o.d -o CMakeFiles/game.dir/src/Entities/Enemy.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Entities/Enemy.cpp
-
-CMakeFiles/game.dir/src/Entities/Enemy.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Entities/Enemy.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Entities/Enemy.cpp > CMakeFiles/game.dir/src/Entities/Enemy.cpp.i
-
-CMakeFiles/game.dir/src/Entities/Enemy.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Entities/Enemy.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Entities/Enemy.cpp -o CMakeFiles/game.dir/src/Entities/Enemy.cpp.s
-
-CMakeFiles/game.dir/src/Entities/Player.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Entities/Player.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Entities/Player.cpp
-CMakeFiles/game.dir/src/Entities/Player.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/game.dir/src/Entities/Player.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Entities/Player.cpp.o -MF CMakeFiles/game.dir/src/Entities/Player.cpp.o.d -o CMakeFiles/game.dir/src/Entities/Player.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Entities/Player.cpp
-
-CMakeFiles/game.dir/src/Entities/Player.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Entities/Player.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Entities/Player.cpp > CMakeFiles/game.dir/src/Entities/Player.cpp.i
-
-CMakeFiles/game.dir/src/Entities/Player.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Entities/Player.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Entities/Player.cpp -o CMakeFiles/game.dir/src/Entities/Player.cpp.s
-
-CMakeFiles/game.dir/src/Levels/Level.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Levels/Level.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Levels/Level.cpp
-CMakeFiles/game.dir/src/Levels/Level.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/game.dir/src/Levels/Level.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Levels/Level.cpp.o -MF CMakeFiles/game.dir/src/Levels/Level.cpp.o.d -o CMakeFiles/game.dir/src/Levels/Level.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Levels/Level.cpp
-
-CMakeFiles/game.dir/src/Levels/Level.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Levels/Level.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Levels/Level.cpp > CMakeFiles/game.dir/src/Levels/Level.cpp.i
-
-CMakeFiles/game.dir/src/Levels/Level.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Levels/Level.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Levels/Level.cpp -o CMakeFiles/game.dir/src/Levels/Level.cpp.s
-
-CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Levels/LevelManager.cpp
-CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o -MF CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o.d -o CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Levels/LevelManager.cpp
-
-CMakeFiles/game.dir/src/Levels/LevelManager.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Levels/LevelManager.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Levels/LevelManager.cpp > CMakeFiles/game.dir/src/Levels/LevelManager.cpp.i
-
-CMakeFiles/game.dir/src/Levels/LevelManager.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Levels/LevelManager.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Levels/LevelManager.cpp -o CMakeFiles/game.dir/src/Levels/LevelManager.cpp.s
-
-CMakeFiles/game.dir/src/States/GameState.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/States/GameState.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/States/GameState.cpp
-CMakeFiles/game.dir/src/States/GameState.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/game.dir/src/States/GameState.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/States/GameState.cpp.o -MF CMakeFiles/game.dir/src/States/GameState.cpp.o.d -o CMakeFiles/game.dir/src/States/GameState.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/States/GameState.cpp
-
-CMakeFiles/game.dir/src/States/GameState.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/States/GameState.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/States/GameState.cpp > CMakeFiles/game.dir/src/States/GameState.cpp.i
-
-CMakeFiles/game.dir/src/States/GameState.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/States/GameState.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/States/GameState.cpp -o CMakeFiles/game.dir/src/States/GameState.cpp.s
-
-CMakeFiles/game.dir/src/States/MenuState.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/States/MenuState.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/States/MenuState.cpp
-CMakeFiles/game.dir/src/States/MenuState.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/game.dir/src/States/MenuState.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/States/MenuState.cpp.o -MF CMakeFiles/game.dir/src/States/MenuState.cpp.o.d -o CMakeFiles/game.dir/src/States/MenuState.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/States/MenuState.cpp
-
-CMakeFiles/game.dir/src/States/MenuState.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/States/MenuState.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/States/MenuState.cpp > CMakeFiles/game.dir/src/States/MenuState.cpp.i
-
-CMakeFiles/game.dir/src/States/MenuState.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/States/MenuState.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/States/MenuState.cpp -o CMakeFiles/game.dir/src/States/MenuState.cpp.s
-
-CMakeFiles/game.dir/src/States/PauseState.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/States/PauseState.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/States/PauseState.cpp
-CMakeFiles/game.dir/src/States/PauseState.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/game.dir/src/States/PauseState.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/States/PauseState.cpp.o -MF CMakeFiles/game.dir/src/States/PauseState.cpp.o.d -o CMakeFiles/game.dir/src/States/PauseState.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/States/PauseState.cpp
-
-CMakeFiles/game.dir/src/States/PauseState.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/States/PauseState.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/States/PauseState.cpp > CMakeFiles/game.dir/src/States/PauseState.cpp.i
-
-CMakeFiles/game.dir/src/States/PauseState.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/States/PauseState.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/States/PauseState.cpp -o CMakeFiles/game.dir/src/States/PauseState.cpp.s
-
-CMakeFiles/game.dir/src/States/State.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/States/State.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/States/State.cpp
-CMakeFiles/game.dir/src/States/State.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/game.dir/src/States/State.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/States/State.cpp.o -MF CMakeFiles/game.dir/src/States/State.cpp.o.d -o CMakeFiles/game.dir/src/States/State.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/States/State.cpp
-
-CMakeFiles/game.dir/src/States/State.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/States/State.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/States/State.cpp > CMakeFiles/game.dir/src/States/State.cpp.i
-
-CMakeFiles/game.dir/src/States/State.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/States/State.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/States/State.cpp -o CMakeFiles/game.dir/src/States/State.cpp.s
-
-CMakeFiles/game.dir/src/Utils/Collision.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Utils/Collision.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Utils/Collision.cpp
-CMakeFiles/game.dir/src/Utils/Collision.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/game.dir/src/Utils/Collision.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Utils/Collision.cpp.o -MF CMakeFiles/game.dir/src/Utils/Collision.cpp.o.d -o CMakeFiles/game.dir/src/Utils/Collision.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Utils/Collision.cpp
-
-CMakeFiles/game.dir/src/Utils/Collision.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Utils/Collision.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Utils/Collision.cpp > CMakeFiles/game.dir/src/Utils/Collision.cpp.i
-
-CMakeFiles/game.dir/src/Utils/Collision.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Utils/Collision.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Utils/Collision.cpp -o CMakeFiles/game.dir/src/Utils/Collision.cpp.s
-
-CMakeFiles/game.dir/src/Utils/Math.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Utils/Math.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Utils/Math.cpp
-CMakeFiles/game.dir/src/Utils/Math.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/game.dir/src/Utils/Math.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Utils/Math.cpp.o -MF CMakeFiles/game.dir/src/Utils/Math.cpp.o.d -o CMakeFiles/game.dir/src/Utils/Math.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Utils/Math.cpp
-
-CMakeFiles/game.dir/src/Utils/Math.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Utils/Math.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Utils/Math.cpp > CMakeFiles/game.dir/src/Utils/Math.cpp.i
-
-CMakeFiles/game.dir/src/Utils/Math.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Utils/Math.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Utils/Math.cpp -o CMakeFiles/game.dir/src/Utils/Math.cpp.s
-
-CMakeFiles/game.dir/src/Utils/Raycast.cpp.o: CMakeFiles/game.dir/flags.make
-CMakeFiles/game.dir/src/Utils/Raycast.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Utils/Raycast.cpp
-CMakeFiles/game.dir/src/Utils/Raycast.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/game.dir/src/Utils/Raycast.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Utils/Raycast.cpp.o -MF CMakeFiles/game.dir/src/Utils/Raycast.cpp.o.d -o CMakeFiles/game.dir/src/Utils/Raycast.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Utils/Raycast.cpp
-
-CMakeFiles/game.dir/src/Utils/Raycast.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Utils/Raycast.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Utils/Raycast.cpp > CMakeFiles/game.dir/src/Utils/Raycast.cpp.i
-
-CMakeFiles/game.dir/src/Utils/Raycast.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Utils/Raycast.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Utils/Raycast.cpp -o CMakeFiles/game.dir/src/Utils/Raycast.cpp.s
-
 CMakeFiles/game.dir/src/main.cpp.o: CMakeFiles/game.dir/flags.make
 CMakeFiles/game.dir/src/main.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/main.cpp
 CMakeFiles/game.dir/src/main.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/game.dir/src/main.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/game.dir/src/main.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/main.cpp.o -MF CMakeFiles/game.dir/src/main.cpp.o.d -o CMakeFiles/game.dir/src/main.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/main.cpp
 
 CMakeFiles/game.dir/src/main.cpp.i: cmake_force
@@ -296,44 +86,46 @@ CMakeFiles/game.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/main.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/main.cpp -o CMakeFiles/game.dir/src/main.cpp.s
 
+CMakeFiles/game.dir/src/Entities/Player.cpp.o: CMakeFiles/game.dir/flags.make
+CMakeFiles/game.dir/src/Entities/Player.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Entities/Player.cpp
+CMakeFiles/game.dir/src/Entities/Player.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/game.dir/src/Entities/Player.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Entities/Player.cpp.o -MF CMakeFiles/game.dir/src/Entities/Player.cpp.o.d -o CMakeFiles/game.dir/src/Entities/Player.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Entities/Player.cpp
+
+CMakeFiles/game.dir/src/Entities/Player.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Entities/Player.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Entities/Player.cpp > CMakeFiles/game.dir/src/Entities/Player.cpp.i
+
+CMakeFiles/game.dir/src/Entities/Player.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Entities/Player.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Entities/Player.cpp -o CMakeFiles/game.dir/src/Entities/Player.cpp.s
+
+CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o: CMakeFiles/game.dir/flags.make
+CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o: /home/yassinejamili/Documents/LilasEscape/src/Entities/Obstacle.cpp
+CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o: CMakeFiles/game.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o -MF CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o.d -o CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o -c /home/yassinejamili/Documents/LilasEscape/src/Entities/Obstacle.cpp
+
+CMakeFiles/game.dir/src/Entities/Obstacle.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/game.dir/src/Entities/Obstacle.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/yassinejamili/Documents/LilasEscape/src/Entities/Obstacle.cpp > CMakeFiles/game.dir/src/Entities/Obstacle.cpp.i
+
+CMakeFiles/game.dir/src/Entities/Obstacle.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/game.dir/src/Entities/Obstacle.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/yassinejamili/Documents/LilasEscape/src/Entities/Obstacle.cpp -o CMakeFiles/game.dir/src/Entities/Obstacle.cpp.s
+
 # Object files for target game
 game_OBJECTS = \
-"CMakeFiles/game.dir/src/Core/Game.cpp.o" \
-"CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o" \
-"CMakeFiles/game.dir/src/Core/Window.cpp.o" \
-"CMakeFiles/game.dir/src/Entities/Dog.cpp.o" \
-"CMakeFiles/game.dir/src/Entities/Enemy.cpp.o" \
+"CMakeFiles/game.dir/src/main.cpp.o" \
 "CMakeFiles/game.dir/src/Entities/Player.cpp.o" \
-"CMakeFiles/game.dir/src/Levels/Level.cpp.o" \
-"CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o" \
-"CMakeFiles/game.dir/src/States/GameState.cpp.o" \
-"CMakeFiles/game.dir/src/States/MenuState.cpp.o" \
-"CMakeFiles/game.dir/src/States/PauseState.cpp.o" \
-"CMakeFiles/game.dir/src/States/State.cpp.o" \
-"CMakeFiles/game.dir/src/Utils/Collision.cpp.o" \
-"CMakeFiles/game.dir/src/Utils/Math.cpp.o" \
-"CMakeFiles/game.dir/src/Utils/Raycast.cpp.o" \
-"CMakeFiles/game.dir/src/main.cpp.o"
+"CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o"
 
 # External object files for target game
 game_EXTERNAL_OBJECTS =
 
-game: CMakeFiles/game.dir/src/Core/Game.cpp.o
-game: CMakeFiles/game.dir/src/Core/ResourceManager.cpp.o
-game: CMakeFiles/game.dir/src/Core/Window.cpp.o
-game: CMakeFiles/game.dir/src/Entities/Dog.cpp.o
-game: CMakeFiles/game.dir/src/Entities/Enemy.cpp.o
-game: CMakeFiles/game.dir/src/Entities/Player.cpp.o
-game: CMakeFiles/game.dir/src/Levels/Level.cpp.o
-game: CMakeFiles/game.dir/src/Levels/LevelManager.cpp.o
-game: CMakeFiles/game.dir/src/States/GameState.cpp.o
-game: CMakeFiles/game.dir/src/States/MenuState.cpp.o
-game: CMakeFiles/game.dir/src/States/PauseState.cpp.o
-game: CMakeFiles/game.dir/src/States/State.cpp.o
-game: CMakeFiles/game.dir/src/Utils/Collision.cpp.o
-game: CMakeFiles/game.dir/src/Utils/Math.cpp.o
-game: CMakeFiles/game.dir/src/Utils/Raycast.cpp.o
 game: CMakeFiles/game.dir/src/main.cpp.o
+game: CMakeFiles/game.dir/src/Entities/Player.cpp.o
+game: CMakeFiles/game.dir/src/Entities/Obstacle.cpp.o
 game: CMakeFiles/game.dir/build.make
 game: CMakeFiles/game.dir/compiler_depend.ts
 game: /usr/lib64/libsfml-graphics.so.2.6.2
@@ -341,7 +133,7 @@ game: /usr/lib64/libsfml-window.so.2.6.2
 game: /usr/lib64/libsfml-audio.so.2.6.2
 game: /usr/lib64/libsfml-system.so.2.6.2
 game: CMakeFiles/game.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Linking CXX executable game"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/yassinejamili/Documents/LilasEscape/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable game"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/game.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

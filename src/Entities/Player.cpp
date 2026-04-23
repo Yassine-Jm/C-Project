@@ -3,149 +3,216 @@
 
 namespace Entities {
 
-Player::Player() :
-    movementSpeed(250.0f),
-    jumpForce(-500.0f),
-    gravity(980.0f),
-    isGrounded(false),
-    isFacingRight(true),
-    currentState(PlayerState::Idle)
-{
-    init();
-}
+    static const float LILA_TARGET_HEIGHT = 260.f;
 
-Player::~Player() {}
-
-void Player::init() {
-    loadTextures();
-    sprite.setTexture(textureIdle);
-    
-    // Set the origin to the center of the sprite to make flipping easier
-    sf::FloatRect bounds = sprite.getLocalBounds();
-    sprite.setOrigin(bounds.width / 2.0f, bounds.height / 2.0f);
-    
-    // Default starting position
-    sprite.setPosition(100.f, 300.f);
-}
-
-void Player::loadTextures() {
-    // Make sure the paths match your VSCode setup relative to the executable
-    if (!textureIdle.loadFromFile("assets/textures/Idle.png")) {
-        std::cerr << "Error: Could not load Idle.png\n";
+    Player::Player()
+        : currentState(PlayerState::Run),
+          previousState(PlayerState::Run),
+          velocity(0.f, 0.f),
+          jumpForce(1400.f),
+          gravity(3200.f),
+          isGrounded(true),
+          groundY(800.f),
+          currentFrame(0),
+          animationTimer(0.f),
+          frameDuration(0.08f),
+          currentFrameW(0),
+          currentFrameH(0),
+          currentTotalFrames(RUN_FRAMES),
+          jumpKeyHeld(false),
+          canDoubleJump(true),
+          hasDoubleJumped(false)
+    {
+        init();
     }
-    if (!textureRun.loadFromFile("assets/textures/Run.png")) {
-        std::cerr << "Error: Could not load Run.png\n";
-    }
-    if (!textureJump.loadFromFile("assets/textures/Jump.png")) {
-        std::cerr << "Error: Could not load Jump.png\n";
-    }
-    // Matching the typo in your provided file tree (Croush.png)
-    if (!textureCrouch.loadFromFile("assets/textures/Croush.png")) {
-        std::cerr << "Error: Could not load Croush.png\n";
-    }
-}
 
-void Player::handleInput() {
-    velocity.x = 0.f;
+    Player::~Player() {}
 
-    // Stealth / Crouch mechanic
-    bool isCrouching = sf::Keyboard::isKeyPressed(sf::Keyboard::Down) || 
-                       sf::Keyboard::isKeyPressed(sf::Keyboard::S);
+    void Player::init() {
+        loadTextures();
 
-    if (isCrouching && isGrounded) {
-        currentState = PlayerState::Crouch;
-        // Lila moves slower or not at all while hiding/crouching
-        velocity.x = 0.f; 
-    } 
-    else {
-        // Horizontal Movement
-        if (sf::Keyboard::isKeyPressed(sf::Keyboard::Right) || sf::Keyboard::isKeyPressed(sf::Keyboard::D)) {
-            velocity.x = movementSpeed;
-            isFacingRight = true;
+        sprite.setTexture(textureRun);
+        currentTotalFrames = RUN_FRAMES;
+        currentFrameW = textureRun.getSize().x / RUN_FRAMES;
+        currentFrameH = textureRun.getSize().y;
+
+        sprite.setTextureRect(sf::IntRect(0, 0, currentFrameW, currentFrameH));
+
+        float scale = LILA_TARGET_HEIGHT / (float)currentFrameH;
+        sprite.setScale(scale, scale);
+
+        sprite.setOrigin(currentFrameW / 2.f, (float)currentFrameH);
+        sprite.setPosition(220.f, groundY);
+
+        // Shadow
+        shadow.setRadius(50.f);
+        shadow.setScale(1.2f, 0.35f);
+        shadow.setFillColor(sf::Color(0, 0, 0, 100));
+        shadow.setOrigin(50.f, 50.f);
+    }
+
+    void Player::loadTextures() {
+        if (!textureRun.loadFromFile("assets/textures/player/Run.png"))
+            std::cerr << "Failed to load Run.png\n";
+        if (!textureJump.loadFromFile("assets/textures/player/Jump.png"))
+            std::cerr << "Failed to load Jump.png\n";
+        if (!textureCrouch.loadFromFile("assets/textures/player/Crouch.png"))
+            std::cerr << "Failed to load Crouch.png\n";
+    }
+
+    void Player::setState(PlayerState newState) {
+        if (currentState == newState) return;
+
+        previousState = currentState;
+        currentState = newState;
+        currentFrame = 0;
+        animationTimer = 0.f;
+
+        switch (newState) {
+            case PlayerState::Run:
+                sprite.setTexture(textureRun);
+                currentTotalFrames = RUN_FRAMES;
+                currentFrameW = textureRun.getSize().x / RUN_FRAMES;
+                currentFrameH = textureRun.getSize().y;
+                frameDuration = 0.07f;
+                break;
+            case PlayerState::Jump:
+                sprite.setTexture(textureJump);
+                currentTotalFrames = JUMP_FRAMES;
+                currentFrameW = textureJump.getSize().x / JUMP_FRAMES;
+                currentFrameH = textureJump.getSize().y;
+                frameDuration = 0.10f;
+                break;
+            case PlayerState::Crouch:
+                sprite.setTexture(textureCrouch);
+                currentTotalFrames = CROUCH_FRAMES;
+                currentFrameW = textureCrouch.getSize().x / CROUCH_FRAMES;
+                currentFrameH = textureCrouch.getSize().y;
+                frameDuration = 0.09f;
+                break;
         }
-        else if (sf::Keyboard::isKeyPressed(sf::Keyboard::Left) || sf::Keyboard::isKeyPressed(sf::Keyboard::A)) {
-            velocity.x = -movementSpeed;
-            isFacingRight = false;
-        }
 
-        // Jumping
-        if ((sf::Keyboard::isKeyPressed(sf::Keyboard::Up) || 
-             sf::Keyboard::isKeyPressed(sf::Keyboard::W) || 
-             sf::Keyboard::isKeyPressed(sf::Keyboard::Space)) && isGrounded) {
-            velocity.y = jumpForce;
-            isGrounded = false;
+        float scale = LILA_TARGET_HEIGHT / (float)currentFrameH;
+        sprite.setScale(scale, scale);
+
+        sprite.setOrigin(currentFrameW / 2.f, (float)currentFrameH);
+        sprite.setTextureRect(sf::IntRect(0, 0, currentFrameW, currentFrameH));
+    }
+
+    void Player::handleInput() {
+        bool jumpPressed = sf::Keyboard::isKeyPressed(sf::Keyboard::Space) ||
+                           sf::Keyboard::isKeyPressed(sf::Keyboard::Up) ||
+                           sf::Keyboard::isKeyPressed(sf::Keyboard::W);
+
+        bool crouchPressed = sf::Keyboard::isKeyPressed(sf::Keyboard::Down) ||
+                             sf::Keyboard::isKeyPressed(sf::Keyboard::S);
+
+        if (jumpPressed && !jumpKeyHeld) {
+            if (isGrounded) {
+                velocity.y = -jumpForce;
+                isGrounded = false;
+                hasDoubleJumped = false;
+                setState(PlayerState::Jump);
+            } else if (canDoubleJump && !hasDoubleJumped) {
+                velocity.y = -jumpForce * 0.85f;
+                hasDoubleJumped = true;
+                currentFrame = 0;
+                animationTimer = 0.f;
+            }
+        }
+        jumpKeyHeld = jumpPressed;
+
+        if (!jumpPressed && velocity.y < -500.f) velocity.y = -500.f;
+
+        if (isGrounded) {
+            if (crouchPressed) setState(PlayerState::Crouch);
+            else setState(PlayerState::Run);
         }
     }
 
-    // Determine current state based on velocity
-    if (!isGrounded) {
-        currentState = PlayerState::Jump;
-    } else if (!isCrouching) {
-        if (velocity.x != 0.f) {
-            currentState = PlayerState::Run;
-        } else {
-            currentState = PlayerState::Idle;
-        }
-    }
-}
-
-void Player::applyPhysics(float deltaTime) {
-    // Apply gravity
-    if (!isGrounded) {
+    void Player::applyPhysics(float deltaTime) {
         velocity.y += gravity * deltaTime;
+        sprite.move(0.f, velocity.y * deltaTime);
+
+        if (sprite.getPosition().y >= groundY) {
+            sprite.setPosition(sprite.getPosition().x, groundY);
+            velocity.y = 0.f;
+            if (!isGrounded) {
+                isGrounded = true;
+                hasDoubleJumped = false;
+            }
+        }
     }
 
-    // Move Lila
-    sprite.move(velocity * deltaTime);
+    void Player::updateAnimation(float deltaTime) {
+        animationTimer += deltaTime;
+        if (animationTimer >= frameDuration) {
+            animationTimer = 0.f;
+            currentFrame++;
 
-    // TODO: Remove this placeholder floor once you implement your Map/Level Collisions
-    if (sprite.getPosition().y >= 500.f) {
-        sprite.setPosition(sprite.getPosition().x, 500.f);
-        velocity.y = 0.f;
+            if (currentState == PlayerState::Jump) {
+                if (currentFrame >= currentTotalFrames)
+                    currentFrame = currentTotalFrames - 1;
+            } else {
+                if (currentFrame >= currentTotalFrames)
+                    currentFrame = 0;
+            }
+
+            sprite.setTextureRect(sf::IntRect(
+                currentFrame * currentFrameW, 0,
+                currentFrameW, currentFrameH
+            ));
+        }
+    }
+
+    void Player::update(float deltaTime) {
+        handleInput();
+        applyPhysics(deltaTime);
+        updateAnimation(deltaTime);
+
+        // Update shadow position (stays at ground under player)
+        shadow.setPosition(sprite.getPosition().x, groundY - 5.f);
+    }
+
+    void Player::draw(sf::RenderWindow& window) {
+        window.draw(shadow);
+        window.draw(sprite);
+    }
+
+    sf::FloatRect Player::getBounds() const {
+        sf::FloatRect b = sprite.getGlobalBounds();
+
+        // Tighter hitbox for fairer collisions
+        float shrinkX = b.width  * 0.30f;
+        float shrinkY = b.height * 0.08f;
+
+        b.left   += shrinkX;
+        b.width  -= shrinkX * 2.f;
+        b.top    += shrinkY;
+        b.height -= shrinkY * 2.f;
+
+        if (currentState == PlayerState::Crouch) {
+            float crouchShrink = b.height * 0.40f;
+            b.top    += crouchShrink;
+            b.height -= crouchShrink;
+        }
+
+        return b;
+    }
+
+    sf::Vector2f Player::getPosition() const { return sprite.getPosition(); }
+
+    void Player::setPosition(float x, float y) {
+        sprite.setPosition(x, y);
+        groundY = y;
+        velocity = sf::Vector2f(0.f, 0.f);
         isGrounded = true;
-    }
-}
-
-void Player::updateAnimation() {
-    // Flip sprite depending on direction
-    if (isFacingRight) {
-        sprite.setScale(1.f, 1.f);
-    } else {
-        sprite.setScale(-1.f, 1.f);
+        hasDoubleJumped = false;
+        setState(PlayerState::Run);
     }
 
-    // Swap textures based on current state (Note: For animated spritesheets later, you will update Rects here)
-    switch (currentState) {
-        case PlayerState::Idle:
-            sprite.setTexture(textureIdle);
-            break;
-        case PlayerState::Run:
-            sprite.setTexture(textureRun);
-            break;
-        case PlayerState::Jump:
-            sprite.setTexture(textureJump);
-            break;
-        case PlayerState::Crouch:
-            sprite.setTexture(textureCrouch);
-            break;
-    }
-}
-
-void Player::update(float deltaTime) {
-    handleInput();
-    applyPhysics(deltaTime);
-    updateAnimation();
-}
-
-void Player::draw(sf::RenderWindow& window) {
-    window.draw(sprite);
-}
-
-// Getters and Setters
-sf::FloatRect Player::getBounds() const { return sprite.getGlobalBounds(); }
-sf::Vector2f Player::getPosition() const { return sprite.getPosition(); }
-void Player::setPosition(float x, float y) { sprite.setPosition(x, y); }
-void Player::setGrounded(bool grounded) { isGrounded = grounded; }
-PlayerState Player::getState() const { return currentState; }
+    void Player::setGrounded(bool grounded) { isGrounded = grounded; }
+    PlayerState Player::getState() const { return currentState; }
+    bool Player::isJumping() const { return !isGrounded; }
 
 } // namespace Entities
